@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+app/static/logos/*.png
+test_logo.png
+test_ai_connection.py
+test_hf.py
