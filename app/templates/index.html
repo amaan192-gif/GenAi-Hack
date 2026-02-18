@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BizForge | Branding Suite</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/htmx.org@1.9.10"></script>
+</head>
+<body class="bg-slate-900 text-white font-sans min-h-screen flex items-center justify-center">
+    <div class="max-w-2xl w-full p-8 bg-slate-800 rounded-2xl shadow-2xl border border-slate-700">
+        <h1 class="text-4xl font-bold text-center mb-2 bg-gradient-to-r from-orange-400 to-red-500 bg-clip-text text-transparent">BizForge</h1>
+        <p class="text-slate-400 text-center mb-8">AI-Powered Brand Identity in Seconds</p>
+
+        <form hx-post="/generate" hx-target="#results" hx-indicator="#loading" class="space-y-4">
+            <input type="text" name="idea" placeholder="Describe your brand (e.g. A futuristic organic coffee shop)" 
+                   class="w-full p-4 bg-slate-700 rounded-lg border border-slate-600 focus:outline-none focus:ring-2 focus:ring-orange-500">
+            <button type="submit" class="w-full bg-orange-600 hover:bg-orange-500 p-4 rounded-lg font-bold transition-all">
+                Forge Brand Identity
+            </button>
+        </form>
+
+        <div id="loading" class="htmx-indicator text-center mt-4 text-orange-400 animate-pulse">
+            🔨 Forging your brand... please wait...
+        </div>
+
+        <div id="results" class="mt-8">
+            </div>
+    </div>
+</body>
+</html>
